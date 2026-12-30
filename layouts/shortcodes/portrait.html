@@ -1,0 +1,3 @@
+{{- with resources.Get "imgs/portrait.png" -}}
+<img src="{{ .RelPermalink }}" alt="Portrait of {{ site.Title }}" title="About Me" class="about-portrait">
+{{- end -}}
